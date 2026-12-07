@@ -1,4 +1,4 @@
-# Hi, I'm Jintao Xu 👋
+# Hi, I'm Jintao👋
 
 I'm a Ph.D. student in Computer Science at the National University of Defense Technology (NUDT).
 My research focuses on AI agents and agentic reinforcement learning.
