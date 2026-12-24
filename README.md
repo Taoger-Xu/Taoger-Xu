@@ -19,24 +19,16 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Taoger-Xu/Step-wise-OPD"><img src="./assets/opd.svg" width="100%" alt="Step-wise OPD · 小模型工具推理蒸馏"></a>
-
-**1.7B 的模型能从 4B 教师那里学到多少？**
-
-我复现了 SOD 的多轮工具推理蒸馏。从冷启动 SFT 到第 170 步，Qwen3-1.7B 在 AIME 2024 和 2025 上的 mean@32 两项均值从 **21.36% 提升至 41.41%**。
-
-[源码](https://github.com/Taoger-Xu/Step-wise-OPD) · [复现手记](https://github.com/Taoger-Xu/Step-wise-OPD/blob/main/site/post.md) · [运行指南](https://github.com/Taoger-Xu/Step-wise-OPD/blob/main/site/guide.md)
-
+<a href="https://github.com/Taoger-Xu/Step-wise-OPD/blob/main/site/post.md"><img src="./assets/opd.svg" width="100%" alt="Step-wise OPD · 日落山谷中通往峰顶的阶梯"></a>
+<p><strong><a href="https://github.com/Taoger-Xu/Step-wise-OPD">Step-wise OPD · 小模型工具推理蒸馏</a></strong></p>
+<p>用 4B 教师逐步指导 Qwen3-1.7B 调用工具解题。训练到第 170 步，AIME 2024/2025 的 mean@32 均值从 <strong>21.36% 提升到 41.41%</strong>。</p>
+<p><a href="https://github.com/Taoger-Xu/Step-wise-OPD/blob/main/site/post.md">复现手记</a> · <a href="https://github.com/Taoger-Xu/Step-wise-OPD/blob/main/site/guide.md">运行指南</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Taoger-Xu/nano-vllm-omni"><img src="./assets/omni.svg" width="100%" alt="nano-vllm-omni · 全模态推理引擎"></a>
-
-**一段语音回答是怎么生成的？**
-
-从 Qwen2.5-Omni 的 Thinker 到 Talker，再到音频输出，我把各阶段拆开，方便跟踪每一步如何调度请求、复用 KV Cache 和流式传递结果。
-
-[源码](https://github.com/Taoger-Xu/nano-vllm-omni) · [项目文档](https://taoger-xu.github.io/nano-vllm-omni/) · [在 Colab 运行](https://colab.research.google.com/github/Taoger-Xu/nano-vllm-omni/blob/main/notebooks/colab_runner.ipynb)
-
+<a href="https://taoger-xu.github.io/nano-vllm-omni/"><img src="./assets/omni.svg" width="100%" alt="nano-vllm-omni · 月夜工作室里的实时声波"></a>
+<p><strong><a href="https://github.com/Taoger-Xu/nano-vllm-omni">nano-vllm-omni · 全模态推理引擎</a></strong></p>
+<p>跟着 Qwen2.5-Omni 的一次语音回答，从 Thinker 读到 Talker，看看引擎如何调度请求、复用 KV Cache，再把音频一段段送出来。</p>
+<p><a href="https://taoger-xu.github.io/nano-vllm-omni/">项目文档</a> · <a href="https://colab.research.google.com/github/Taoger-Xu/nano-vllm-omni/blob/main/notebooks/colab_runner.ipynb">在 Colab 运行</a></p>
 </td>
 </tr>
 </table>
