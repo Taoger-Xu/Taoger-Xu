@@ -43,12 +43,7 @@
 
 ### 🧩 开源贡献
 
-我在 [vLLM-Omni](https://github.com/vllm-project/vllm-omni) 的 MiniMax-H3 图像生成管线里，跟进了两个分别发生在文本编码和扩散去噪阶段的问题。
-
-| 阶段 | 我的改动 | PR |
-| --- | --- | --- |
-| 扩散去噪 | 在 `_denoise()` 中上报去噪进度，让调用方能看到生成到了哪一步。 | [#11979 · 已合并](https://github.com/vllm-project/vllm-omni/pull/11979) |
-| 文本编码 | 提交修复，让 `_encode_text()` 触发顺序卸载钩子 `SequentialOffloadHook`。 | [#12380 · 查看进展](https://github.com/vllm-project/vllm-omni/pull/12380) |
+[vLLM-Omni](https://github.com/vllm-project/vllm-omni) · [查看我的 PR →](https://github.com/vllm-project/vllm-omni/pulls?q=is%3Apr+author%3ATaoger-Xu)
 
 ### 📚 从博客里挑了几篇
 
