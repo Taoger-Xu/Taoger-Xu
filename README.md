@@ -38,6 +38,14 @@
 <img src="./assets/pr-accelerator.svg" width="21" height="21" align="absmiddle" alt=""> &nbsp; **[vLLM-Omni](https://github.com/vllm-project/vllm-omni)** &nbsp; ★ 8.5k &nbsp; · &nbsp; 已合并 [#11979](https://github.com/vllm-project/vllm-omni/pull/11979) &nbsp; · &nbsp; 已提交 [#12380](https://github.com/vllm-project/vllm-omni/pull/12380)<br>
 为 MiniMax-H3 图像生成补充去噪进度上报，并提交文本编码阶段的模型卸载修复。
 
+### 🎓 在学的课程
+
+| 课程 | 我的作业与笔记 |
+| :--- | :--- |
+| **[Stanford CS336](https://cs336.stanford.edu/)**<br>从零构建语言模型 | [并行计算 Lab](https://taoger-xu.github.io/note/course/cs336/lab/parallelism/) · [FlashAttention](https://taoger-xu.github.io/note/course/cs336/lecture/flashattention/) · [课程笔记](https://taoger-xu.github.io/note/course/cs336/) |
+| **[CMU 11-768](https://www.cmu-agents.com/)**<br>AI 智能体 | [工具调用](https://taoger-xu.github.io/note/course/cmu-agent/#agent-capabilities-1-tool-use) · [多智能体协作](https://taoger-xu.github.io/note/course/cmu-agent/#agent-capabilities-4-planning-task-decomposition-and-multi-agent-coordination) · [课程笔记](https://taoger-xu.github.io/note/course/cmu-agent/) |
+| **[UC Berkeley CS285](https://rail.eecs.berkeley.edu/deeprlcourse/)**<br>深度强化学习 | [HW1 模仿学习](https://taoger-xu.github.io/note/course/cs285/lab/hw1-imitation-learning/) · [HW2 策略梯度](https://taoger-xu.github.io/note/course/cs285/lab/hw2-policy-gradients/) · [HW3 DQN 与 SAC](https://taoger-xu.github.io/note/course/cs285/lab/hw3-dqn-sac/)<br>[HW4 大模型强化学习](https://taoger-xu.github.io/note/course/cs285/lab/hw4-llm-rl/) · [HW5 离线强化学习](https://taoger-xu.github.io/note/course/cs285/lab/hw5-offline-rl/) · [课程笔记](https://taoger-xu.github.io/note/course/cs285/) |
+
 ### 📚 从博客里挑了几篇
 
 **推理系统**　[如何设计一个轻量推理引擎？从 Mini-SGLang 说起](https://taoger-xu.github.io/note/blog/mini-sglang/) · [FlashAttention 课程笔记](https://taoger-xu.github.io/note/course/cs336/lecture/flashattention/)
