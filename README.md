@@ -41,9 +41,10 @@
 </tr>
 </table>
 
-### 🧩 开源贡献
+### 🤝 开源贡献
 
-[vLLM-Omni](https://github.com/vllm-project/vllm-omni) · [查看我的 PR →](https://github.com/vllm-project/vllm-omni/pulls?q=is%3Apr+author%3ATaoger-Xu)
+<img src="./assets/pr-accelerator.svg" width="21" height="21" align="absmiddle" alt=""> &nbsp; **[vLLM-Omni](https://github.com/vllm-project/vllm-omni)** &nbsp; ★ 8.5k &nbsp; · &nbsp; 已合并 [#11979](https://github.com/vllm-project/vllm-omni/pull/11979) &nbsp; · &nbsp; 已提交 [#12380](https://github.com/vllm-project/vllm-omni/pull/12380)<br>
+为 MiniMax-H3 图像生成补充去噪进度上报，并提交文本编码阶段的模型卸载修复。
 
 ### 📚 从博客里挑了几篇
 
